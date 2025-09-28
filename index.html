@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khushwant Bhure – Portfolio</title>
+  <style>
+    /* Reset & base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background: #f3f4f6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* Header */
+    header { background: #1e40af; color: white; text-align: center; padding: 50px 20px; }
+    header img { width: 140px; height: 140px; border-radius: 50%; margin-bottom: 20px; border: 4px solid white; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; color: #c7d2fe; }
+
+    /* Section */
+    section { max-width: 1000px; margin: 0 auto; padding: 80px 20px; }
+
+    section h2 { font-size: 2rem; margin-bottom: 30px; text-align: center; }
+
+    /* About */
+    .about { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; }
+    .about img { flex: 1 1 300px; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .about .text { flex: 2 1 400px; }
+
+    /* Skills */
+    .skills { background: #ffffff; border-radius: 10px; padding: 40px; box-shadow: 0 8px 20px rgba(0,0,0,0.05); display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px; }
+    .skills span { background: #e0e7ff; color: #1e40af; padding: 10px; text-align: center; border-radius: 8px; font-weight: 500; }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .project-card { background: #ffffff; padding: 20px; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.05); transition: transform 0.3s, box-shadow 0.3s; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.1); }
+    .project-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .project-card p { font-size: 0.95rem; margin-bottom: 10px; color: #555; }
+    .project-card a { color: #1e40af; font-weight: 500; }
+
+    /* Contact */
+    .contact { text-align: center; background: #e0e7ff; padding: 50px 20px; border-radius: 10px; }
+    .contact p { margin-bottom: 20px; color: #1e3a8a; }
+    .contact a { margin: 0 10px; color: #1e40af; font-weight: 500; }
+
+    /* Footer */
+    footer { text-align: center; padding: 30px 20px; background: #1e3a8a; color: #d1d5db; font-size: 0.9rem; }
+
+    /* Responsive */
+    @media(max-width:768px) {
+      .about { flex-direction: column; text-align: center; }
+      .about img { margin-bottom: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://via.placeholder.com/140" alt="Profile Photo">
+    <h1>Khushwant Bhure</h1>
+    <p>Electronics & Telecommunication Engineer | IoT Enthusiast</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <img src="https://via.placeholder.com/400x300" alt="Workspace">
+      <div class="text">
+        <p>I am a final-year Electronics and Telecommunication student passionate about embedded systems, IoT solutions, and innovative automation. I enjoy transforming ideas into working prototypes and experimenting with new microcontrollers and sensors.</p>
+        <p>Besides academics, I explore web development, programming languages, and keep up with AI and emerging tech trends.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>C / C++</span>
+      <span>Embedded Systems</span>
+      <span>Arduino & ESP32</span>
+      <span>IoT (Blynk, Ubidots)</span>
+      <span>Proteus PCB Design</span>
+      <span>VHDL & FPGA Basics</span>
+      <span>Python</span>
+      <span>HTML / CSS / JS</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Plant Watering System (ESP32 + IoT)</h3>
+        <p>Automated watering system using ESP32, soil moisture sensors, and Blynk IoT for real-time control.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Air Quality Monitoring System</h3>
+        <p>IoT-based indoor air quality monitoring using ESP32 and gas sensors with live dashboard.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Digital Temperature Controller</h3>
+        <p>Heater control using LM35 sensor, relay module, and 8051/Arduino programming for precise regulation.</p>
+        <a href="#">View Project</a>
+      </div>
+      <div class="project-card">
+        <h3>Vehicle Movement-Based Street Lights</h3>
+        <p>Prototype that automatically toggles street lights based on vehicle detection to save energy.</p>
+        <a href="#">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Get In Touch</h2>
+    <p>Have a project or just want to say hi? I’d love to connect.</p>
+    <a href="mailto:khushwantdbhure@gmail.com">Email</a>
+    <a href="https://linkedin.com">LinkedIn</a>
+    <a href="https://github.com/khushwantb11">GitHub</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Khushwant Bhure – Built with ❤️ and HTML/CSS
+  </footer>
+
+</body>
+</html>
